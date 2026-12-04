@@ -67,7 +67,7 @@ bool checkWinner(char board[3][3]) {
     }
 
 
-    // Check columns
+    // Check columns:if all three cells in acolumn match, aplayer wins
     for (int col = 0; col < 3; col++) {
 
         if (board[0][col] == board[1][col] &&
@@ -78,12 +78,12 @@ bool checkWinner(char board[3][3]) {
     }
 
 
-    // Check first diagonal
+    // Check first diagonal(top-left to bottom-right)
     if (board[0][0] == board[1][1] &&
         board[1][1] == board[2][2]) {
 
         return true;
-    }
+    }?? check anti-diagona (top-right to bottom-left)
 
 
     // Check second diagonal
